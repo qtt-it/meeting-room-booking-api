@@ -52,7 +52,7 @@ jobs:
         run: docker compose config --quiet
       - name: Build and start the complete stack
         run: docker compose up --build -d --wait --wait-timeout 180
-      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
         with:
           node-version: "22"
       - name: Check health, auth and rooms
